@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-body {
+#bodyIn {
     background-image: url(img/VvsH.jpeg);
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -126,4 +126,67 @@ main {
     margin: 0 auto;
     margin-top: 50px;
     margin-bottom: 50px;
+    font-family: Candara, sans-serif;
+}
+
+.hero-per {
+    background-color: rgb(255, 145, 0);
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.heroper-content {
+    position: relative;
+    z-index: 1;
+}
+
+.heroper-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-family: Candara, sans-serif;
+}
+
+.heroper-content p {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-family: Candara, sans-serif;
+}
+
+#bodyper {
+     background-image: url(img/fondopers.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+background-size: cover;
+min-height: 100vh;
+}
+
+.cardEst {
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #000000;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 12px;
+    align-items: center;
+    width: 1600px;
+    display: flex;
+    justify-content: flex-start;    
+    min-height: 100vh;
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 10px;
+
+
+}
+
+.table img {
+    height: 300px;
+    width: 390px;
+    border: 5px solid black;
+    border-radius: 10px;
 }

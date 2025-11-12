@@ -4,6 +4,9 @@
     box-sizing: border-box;
 }
 
+
+
+
 #bodyIn {
     background-image: url(img/VvsH.jpeg);
     background-repeat: no-repeat;
@@ -12,6 +15,9 @@
 background-size: cover;
 min-height: 100vh;
 }
+
+
+
 
 .site-header {
     display: flex;
@@ -23,16 +29,25 @@ min-height: 100vh;
     text-align: center;
 }
 
+
+
+
 .site-header .nombre h1 {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 24px;
 }
+
+
+
 
 .site-header .main-nav ul {
     list-style: none;
     display: flex;
     gap: 20px;
 }
+
+
+
 
 .site-header .main-nav ul li a {
     color: white;
@@ -42,9 +57,15 @@ min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
 }
 
+
+
+
 .site-header .main-nav ul li a:hover {
     color: rgb(255, 238, 0)
 }
+
+
+
 
 .hero {
     background-color: rgb(53, 173, 29);
@@ -57,10 +78,16 @@ min-height: 100vh;
     position: relative;
 }
 
+
+
+
 .hero-content {
     position: relative;
     z-index: 1;
 }
+
+
+
 
 .hero-content h2 {
     font-size: 48px;
@@ -68,11 +95,17 @@ min-height: 100vh;
     font-family: Candara, sans-serif;
 }
 
+
+
+
 .hero-content p {
     font-size: 28px;
     margin-bottom: 20px;
     font-family: Candara, sans-serif;
 }
+
+
+
 
 .card {
     background-color: rgba(0, 0, 0, 0.4);
@@ -86,17 +119,29 @@ min-height: 100vh;
     justify-content: flex-start;    
     min-height: 100vh;
     margin: 0 auto;
-    margin-top: 50px;
+    margin-top: 10px;
     margin-bottom: 10px;
 
 
+
+
+
+
+
+
 }
+
+
+
 
 .card p {
     font-size: 18px;
     margin-bottom: 20px;
     font-family: Candara, sans-serif;
 }
+
+
+
 
 .card img {
     height: 300px;
@@ -105,12 +150,19 @@ min-height: 100vh;
     border-radius: 10px;
 }
 
+
+
+
 main {
     display: grid;
     grid-template-columns: 3fr, 1fr;
+    flex: 1;
     gap: 20px;
     padding: 10px;
 }
+
+
+
 
 .inicio2 {
     background-color: rgba(0, 0, 0, 0.4);
@@ -121,13 +173,39 @@ main {
     align-items: center;
     width: 700px;
     display: flex;
-    justify-content: flex-start;    
+    justify-content: flex-start;  
     min-height: 100vh;
     margin: 0 auto;
     margin-top: 50px;
     margin-bottom: 50px;
     font-family: Candara, sans-serif;
 }
+
+
+aside img {
+    height: 340px;
+    width: 198px;
+    border: 5px solid black;
+    border-radius: 10px;
+    display: flex;
+}
+
+
+aside h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-family: Candara, sans-serif;
+    text-align: center;
+}
+
+
+aside h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: Candara, sans-serif;
+    text-align: center;
+}
+
 
 .hero-per {
     background-color: rgb(255, 145, 0);
@@ -140,10 +218,16 @@ main {
     position: relative;
 }
 
+
+
+
 .heroper-content {
     position: relative;
     z-index: 1;
 }
+
+
+
 
 .heroper-content h2 {
     font-size: 48px;
@@ -151,11 +235,17 @@ main {
     font-family: Candara, sans-serif;
 }
 
+
+
+
 .heroper-content p {
     font-size: 28px;
     margin-bottom: 20px;
     font-family: Candara, sans-serif;
 }
+
+
+
 
 #bodyper {
      background-image: url(img/fondopers.jpg);
@@ -165,6 +255,9 @@ main {
 background-size: cover;
 min-height: 100vh;
 }
+
+
+
 
 .cardEst {
     background-color: rgba(255, 255, 255, 0.6);
@@ -182,7 +275,16 @@ min-height: 100vh;
     margin-bottom: 10px;
 
 
+
+
+
+
+
+
 }
+
+
+
 
 .table img {
     height: 300px;
@@ -190,6 +292,27 @@ min-height: 100vh;
     border: 5px solid black;
     border-radius: 10px;
 }
+
+
+.cardEst th {
+font-family: Candara, sans-serif;
+}
+
+
+.cardEst h1 {
+font-family: Candara, sans-serif;
+}
+
+
+.cardEst td {
+font-family: Candara, sans-serif;
+}
+
+
+.cardEst li {
+font-family: Candara, sans-serif;
+}
+
 
 #bodyArc {
      background-image: url(img/Uafondo.webp);
@@ -199,6 +322,9 @@ min-height: 100vh;
 background-size: cover;
 min-height: 100vh;
 }
+
+
+
 
 .hero-arc {
     background-color: rgb(0, 110, 255);
@@ -211,10 +337,16 @@ min-height: 100vh;
     position: relative;
 }
 
+
+
+
 .heroarc-content {
     position: relative;
     z-index: 1;
 }
+
+
+
 
 .heroarc-content h2 {
     font-size: 48px;
@@ -222,11 +354,17 @@ min-height: 100vh;
     font-family: Candara, sans-serif;
 }
 
+
+
+
 .heroarc-content p {
     font-size: 28px;
     margin-bottom: 20px;
     font-family: Candara, sans-serif;
 }
+
+
+
 
 .div img {
     height: 300px;
@@ -235,10 +373,64 @@ min-height: 100vh;
     border-radius: 10px;
 }
 
+
+
+
 ul {
     list-style-type: circle;
 }
 
+
+
+
 ul ul {
     list-style-type: disc;
 }
+
+
+aside {
+  width: 30%;
+  padding-left: 20px;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-top: 10px;
+  font-style: Candara, sans-serif;
+  color: white;
+  border-radius: 12px;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+.lado {
+   display: flex;
+   align-items: flex-start;
+   gap: 20px;
+}
+
+
+aside img {
+    height: 440px;
+    width: 298px;
+    border: 5px solid black;
+    border-radius: 10px;
+    display: flex;
+}
+
+
+aside h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-family: Candara, sans-serif;
+    text-align: center;
+}
+
+
+aside h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: Candara, sans-serif;
+    text-align: center;
+}
+
+

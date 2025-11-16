@@ -26,6 +26,19 @@ min-height: 100vh;
 .site-header .nombre h1 {
     font-family: Candara, sans-serif;
     font-size: 24px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.site-header .nombre h1::before {
+    content: "";
+    display: inline-block;
+    height: 60px;
+    width: 60px;
+    background-image: url(img/UA.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
 }
 
 .site-header .main-nav ul {
